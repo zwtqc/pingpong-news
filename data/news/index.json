@@ -464,6 +464,102 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-51ca55f0c8cb",
+    "title": "市场暖意骤增！这些深度破发的港股，能抄底吗？",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-ec23e5fd1f9f",
+    "title": "英伟达支持的新云公司CoreWeave、Nebius或被踢出纳斯达克100指数",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-3f7f2a470eea",
+    "title": "美国可负担住房建设遭遇本土采购之困",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-45d40ed02ee5",
+    "title": "伊朗美元汇率首次突破300万里亚尔",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-c18ceac0dce5",
+    "title": "MiniMax 披露内部模型逆向评估结果：用Rust重构知名闭源软件",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-05ae62e06c71",
+    "title": "瑞士选民支持放宽武器出口，军工企业迎来胜利",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-75ae7b1268c4",
+    "title": "丽水常务副市长于会游：全力保障企业投资放心、经营安心、创业舒心",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-430268f9add5",
+    "title": "603213，12月4日起连续停牌至终止上市",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-cb1042534579",
+    "title": "娃哈哈下沙基地多条生产线暂停，知情人士：娃小宗产品未进入生产阶段",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-25744a09ac50",
+    "title": "俄军称摧毁三套乌克兰“海王星”导弹系统发射装置",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-1f1e139f568d",
+    "title": "代表称，欧佩克+将在2027年初维持原油产量配额不变",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-326b9ae6a0a5",
+    "title": "600180，突发！涉嫌信息披露违法违规，被证监会立案，此前4连板，股民：“抬走，下一位”",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-ba00bd33fa0f",
     "title": "张朝阳谈“大模型”：庆幸2022年没入场，还没回答好“谁真赚钱了”",
     "source": "新浪体育",
@@ -602,102 +698,6 @@
   {
     "id": "news-caad113bc644",
     "title": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-e6603a24f052",
-    "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-85f9f0423aa0",
-    "title": "特朗普家族旗下加密货币WLFI一日腰斩 甩锅币安自动平仓",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-4a3d83d02b30",
-    "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-73c0a5598ad8",
-    "title": "机构：今年全球内存市场规模接近一万亿美元 一年增至4.2倍",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-263e87dfd7d8",
-    "title": "伊朗：三艘油轮关闭导航闯入禁区 其中一艘在霍尔木兹海峡以东触雷起火",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-77af63409ae0",
-    "title": "美国媒体：伊朗利用星链协助对美国发动袭",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-33315ce45a27",
-    "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-601c8ecb327d",
-    "title": "美国AI数据中心建设热潮 加剧全美建筑劳动力紧张局面",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-b1de82375ca2",
-    "title": "特朗普背书的加密代币隔夜暴跌50%",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-9953861a63d8",
-    "title": "伊朗驻德国大使与伊朗外长举行会晤",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-7c4d4de13c35",
-    "title": "伊朗：在霍尔木兹海峡上空击落一架侦察无人机",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-b2cbff9a08b8",
-    "title": "美国就业报告公布前，市场对美联储加息的预期依然高涨",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
