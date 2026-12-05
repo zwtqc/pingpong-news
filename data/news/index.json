@@ -464,6 +464,62 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-91f77870e9a5",
+    "title": "沙特、埃及、巴基斯坦、土耳其四国外长多哈会晤，支持巴卡调解并呼吁缓和地区紧张",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-35b66d1a3f8e",
+    "title": "黎总理：抗议活动致80余名军警受伤，相关暴力属于战争行为",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-d6ae554e1a4b",
+    "title": "英国政府选定Quantinuum推进容错量子计算",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-076dcc012871",
+    "title": "美国调查F-16战机在伊朗附近坠毁是否为友军火力所致",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-0c9e81831d9b",
+    "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-2cdbb8d47221",
+    "title": "以军总参谋长立场转变，支持条件有利时美以联合打击伊朗",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-cd0c7479b839",
+    "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-fa6becdd9b99",
     "title": "卡塔尔将延长受损LNG设施的不可抗力期限",
     "source": "新浪体育",
@@ -642,62 +698,6 @@
   {
     "id": "news-431181a21de5",
     "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-7a223212c94b",
-    "title": "拉加德将出任世界经济论坛董事会主席",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-64b6a6b81f08",
-    "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-286e7fb2a31a",
-    "title": "美军F‑16疑似被伊朗导弹击落 飞行员获救",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-9bb8047fc99d",
-    "title": "一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-c1c84ecd4a53",
-    "title": "12月5日隔夜要闻：美股三大指数收跌 英伟达重挫8% 油价续挫 铜价回落 比特币大跌",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-0c89fd42ff6f",
-    "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-92a796deaec6",
-    "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
