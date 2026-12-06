@@ -4,8 +4,8 @@
   "name_zh": "中国乒乓球超级联赛",
   "level": "china_super_league",
   "category": "domestic",
-  "start_date": "2026-12-10",
-  "end_date": "2027-01-14",
+  "start_date": "2026-12-11",
+  "end_date": "2027-01-15",
   "location": {
     "city": "北京",
     "country": "CHN",
@@ -23,5 +23,5 @@
     }
   ],
   "status": "upcoming",
-  "updated_at": "2026-12-05T23:51:17.970673"
+  "updated_at": "2026-12-06T05:56:58.178707"
 }
