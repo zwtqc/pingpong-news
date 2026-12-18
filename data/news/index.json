@@ -464,6 +464,70 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-e6074c6de470",
+    "title": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-fd9bbd5558ec",
+    "title": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-1691e5b24025",
+    "title": "韩国总统李在明：政策独立性不能作为央行豁免搬迁的理由",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-3f41b48ac6b3",
+    "title": "巴西计划在2027年发行新的人民币债券并回购外债",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-4fb5909dd8cc",
+    "title": "特朗普政府放松重型卡车空气污染管控 或抬升排放水平",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-e2fc9fa1d6c4",
+    "title": "美国航空管理部门新AI工具遭举报 被指增加飞机相撞风险",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-bef1c085e197",
+    "title": "参议员哈桑就人工智能与数据中心事宜质询美国内政部长",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-9897e2a3223c",
+    "title": "纽约汇市：美元势创逾两年来最长周连涨纪录",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-3a8ef33e9295",
     "title": "美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%",
     "source": "新浪体育",
@@ -634,70 +698,6 @@
   {
     "id": "news-7bc00a4ba4a8",
     "title": "纽约联储主席威廉姆斯称：AI驱动的通胀可能需要更高利率",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-90ad4556fdf3",
-    "title": "美联储正在重新思考利率信号方式，“点阵图”可能被什么取代？",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-b2a3e30a64db",
-    "title": "市场迎来创纪录期权到期，与1929年出现诡异相似之处",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-64e54cea531c",
-    "title": "美国消费者信心指数升至10个月高点 通胀预期有所降温",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-15a206621462",
-    "title": "“四巫日”预计将加剧市场波动",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-264e333f9958",
-    "title": "BTIG警告：半导体反弹或许并非底部",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-d5ed3c66c3e0",
-    "title": "美国将打造人工智能供应链中断预警平台",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-d7ae0079f640",
-    "title": "Anthropic即将纳入纳斯达克100指数，股票需求有望增加",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-6d6141b33b84",
-    "title": "文件显示：英伟达要求AI云服务商审查其客户的客户",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
