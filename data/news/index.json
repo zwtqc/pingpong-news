@@ -464,6 +464,14 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-6d62565a2733",
+    "title": "AI热潮是暂歇还是幻灭？4.5万亿美元市值蒸发引发华尔街激辩",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-9b8ed7b025f8",
     "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
     "source": "新浪体育",
@@ -690,14 +698,6 @@
   {
     "id": "news-4628fe3553d3",
     "title": "消费行情年末再起，有消费基金却先撤了",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-592c867ffa32",
-    "title": "超强厄尔尼诺来袭，万亿美元损失谁“买单”",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
