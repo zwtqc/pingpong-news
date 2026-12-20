@@ -464,6 +464,86 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-fa7aa1077aa3",
+    "title": "12月21日周末要闻：美参议院通过芯片出口法案 SpaceX推迟星舰试飞 微软CEO建议AI网络防御按算力成本定价",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-a4f1de092584",
+    "title": "美债交易员已将目光投向明年初 通胀和就业数据将成关注焦点",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-7577844b9fcf",
+    "title": "SpaceX因天气和发射台故障推迟星舰试飞",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-e2932f48ee63",
+    "title": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-ca12649f4837",
+    "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-4b7343cdc2ad",
+    "title": "美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-4ff06a2d9ab1",
+    "title": "艾森科特给特朗普的信息：我不会糊弄你",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-dedb74d3904e",
+    "title": "鲁比奥对共和党能否赢得2028年大选持怀疑态度",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-cb3497a8b55a",
+    "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-25b6bf33c0d7",
+    "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-934a99f0c539",
     "title": "纳德拉建议AI网络防御按算力成本定价",
     "source": "新浪体育",
@@ -618,86 +698,6 @@
   {
     "id": "news-d57764a97a6d",
     "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-5dd30543ae37",
-    "title": "特朗普威胁从韩国撤军 要求解决美韩贸易逆差问题",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-79cc5ed3ede8",
-    "title": "航天智造人事变动背后：核心主业营收毛利齐跌，承诺期刚过业绩“变脸”",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-1c097dee2065",
-    "title": "*ST晶华连吃跌停背后：涉嫌欺诈发行亿元罚单压顶，重大违法退市风险高悬",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-5226ab7ae7c8",
-    "title": "美媒曝泽连斯基对特朗普失去耐心，欧洲盟友担忧美援生变",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-084e0dd0e3fa",
-    "title": "今日比特币：徘徊于4.6万美元，美国现货比特币ETF年内净流出75.5亿美元",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-c5cc5aa5d1fc",
-    "title": "澳内政部遭网络攻击，全澳12月已有逾90家机构遇袭",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-e69f0bfaf627",
-    "title": "机构：实物资产牛市接近尾声，下调大宗商品、黄金及基础设施投资评级",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-fafb39fdd02c",
-    "title": "美情报界称俄罗斯策动塞兵工厂爆炸，塞方寻求国际协查",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-3636cc1496c5",
-    "title": "特朗普称数周内解密“极其敏感”文件",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-99c446fca5e7",
-    "title": "以色列爆发艾森科特上任以来最大规模抗议",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
