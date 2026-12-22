@@ -4,8 +4,8 @@
   "name_zh": "WTT 冠军赛",
   "level": "champions",
   "category": "international",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-23",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-24",
   "location": {
     "city": "杭州",
     "country": "CHN",
@@ -23,5 +23,5 @@
     }
   ],
   "status": "ongoing",
-  "updated_at": "2026-12-21T18:06:41.444871"
+  "updated_at": "2026-12-22T00:56:29.978570"
 }

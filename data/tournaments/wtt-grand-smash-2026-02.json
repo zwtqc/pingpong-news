@@ -4,8 +4,8 @@
   "name_zh": "WTT 大满贯",
   "level": "grand_smash",
   "category": "international",
-  "start_date": "2026-11-21",
-  "end_date": "2026-12-06",
+  "start_date": "2026-11-22",
+  "end_date": "2026-12-07",
   "location": {
     "city": "Singapore",
     "country": "SGP",
@@ -23,5 +23,5 @@
     }
   ],
   "status": "completed",
-  "updated_at": "2026-12-21T18:06:41.444865"
+  "updated_at": "2026-12-22T00:56:29.978556"
 }
