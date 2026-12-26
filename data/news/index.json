@@ -464,6 +464,54 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-79182ee9d4e9",
+    "title": "贝鲁特机场道路冲突持续 黎军方警告将军事干预",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-1c21256796a2",
+    "title": "美方加码对古施压 沃尔兹称古巴政权根基不稳",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-e8a4f0d09533",
+    "title": "纽约州民主党参议员被指八年拒付房租，遭房东起诉索赔5.6万美元",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-26c2d8589d69",
+    "title": "Coinbase遭黑客窃取企业资金 称用户资产未受影响",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-b3cf58533d4c",
+    "title": "德国2026年工业产出预计连续第五年下降",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-d77da42d430e",
+    "title": "美军大批空中加油机调往佛罗里达",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-21b09f47ab10",
     "title": "美国空军十余架空中加油机飞抵佛罗里达州",
     "source": "新浪体育",
@@ -474,6 +522,22 @@
   {
     "id": "news-b915f2d5352b",
     "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-0cbb0fb76fdc",
+    "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-fd9dbf75070e",
+    "title": "罗杰斯遭遇网络安全事件，部分客户信息疑似泄露",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
@@ -634,70 +698,6 @@
   {
     "id": "news-f8d15716b8b1",
     "title": "Coinbase确认企业资金遭黑客攻击",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-14a134db92d5",
-    "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-c6237f835137",
-    "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-8b516a8e7337",
-    "title": "圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-8eed712e814e",
-    "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-aaad63c68264",
-    "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-8f82a790a783",
-    "title": "Coinbase因存款处理程序漏洞遭利用，损失超过8000万美元",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-f12c7ab37a31",
-    "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-dda11bf62833",
-    "title": "报道：伊朗寻求摆脱对原油出口的依赖",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
