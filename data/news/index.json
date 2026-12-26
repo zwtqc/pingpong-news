@@ -464,6 +464,38 @@
     "is_chinese_related": true
   },
   {
+    "id": "news-97caa240a4d7",
+    "title": "马斯克：我创办OpenAI只是当作副业",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-ee502fca95c6",
+    "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-bc3b2233653f",
+    "title": "唯特偶大股东及高管或“掐点”减持，套现近5亿元！昔日3倍牛股，收监管警示函",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
+    "id": "news-28f6f3a4f5b6",
+    "title": "娃哈哈宣布下沙基地将于12月28日复工复产：逾期未返岗按旷工处理",
+    "source": "新浪体育",
+    "published_at": "",
+    "category": "media",
+    "is_chinese_related": false
+  },
+  {
     "id": "news-0fffa0822649",
     "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
     "source": "新浪体育",
@@ -666,38 +698,6 @@
   {
     "id": "news-aa619239fac0",
     "title": "商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-2f82f4b2f9a4",
-    "title": "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-c9b3da9e76a4",
-    "title": "伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的依赖 目前经济占比已不足10%",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-0e4eb7cd8d3d",
-    "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
-    "source": "新浪体育",
-    "published_at": "",
-    "category": "media",
-    "is_chinese_related": false
-  },
-  {
-    "id": "news-81148aba82e3",
-    "title": "万辰集团信披违规，董秘被罚100万",
     "source": "新浪体育",
     "published_at": "",
     "category": "media",
